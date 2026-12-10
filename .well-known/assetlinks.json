@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ingarrezola.twa",
+        "sha256_cert_fingerprints": ["F2:79:DB:62:4E:40:7D:68:7F:F8:1D:BE:73:E6:F6:61:1A:CD:B9:EC:ED:1C:23:75:FB:8D:A8:53:CF:BB:2E:72"]
+      }
+    }]
